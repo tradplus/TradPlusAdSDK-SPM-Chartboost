@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.19.0")
+            .exact("15.20.0")
         ),
         .package(
             url: "https://github.com/ChartBoost/chartboost-monetization-ios-sdk.git",
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPChartboostAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Chartboost/releases/download/15.19.0/TPChartboostAdapter-15.19.0.xcframework.zip",
-            checksum: "1c2f1cafb406c46c27ec9137eaf44b688bc3299112a5ea7c6452478bb48a65b5"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Chartboost/releases/download/15.20.0/TPChartboostAdapter-15.20.0.xcframework.zip",
+            checksum: "d84de051f6704ed78e1f0d2dc16093c6b52706ee948445f5d0ca6d3db2421ba1"
         ),
     ]
 )
